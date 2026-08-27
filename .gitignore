@@ -1,0 +1,14 @@
+# Ignore tool caches and configs
+.cache/
+.codex/
+.config/
+.copilot/
+.eclipse/
+.Jemminx/
+
+# Ignore standard IDE files if you don't want to share them
+.settings/
+.project
+.classpath
+bin/
+target/
